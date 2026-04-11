@@ -60,14 +60,13 @@
             <i class="fab fa-whatsapp text-2xl"></i>
             Message Us
           </a>
-          <a href="#demo" class="flex-1 md:flex-none border-2 border-zinc-700 hover:border-violet-500 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center justify-center transition">
-            See Live Demo
-          </a>
-        </div>
+       <button onclick="window.chatbase.open()" class="flex-1 md:flex-none border-2 border-zinc-700 hover:border-violet-500 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center justify-center transition">
+  See Live Demo
+</button>
       </div>
 
       <!-- Chat Preview Animation -->
-      <div class="relative flex justify-center chat-preview">
+      <div onclick="window.chatbase.open()" class="relative flex justify-center chat-preview" style="cursor: pointer;">
         <div class="bg-zinc-900 border border-zinc-700 rounded-3xl p-8 shadow-2xl max-w-sm w-full">
           <div class="flex items-center gap-3 mb-6">
             <div class="w-10 h-10 bg-violet-600 rounded-2xl flex items-center justify-center text-white font-bold">B</div>
